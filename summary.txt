@@ -1,5 +1,18 @@
-Sales Analysis Summary
----------------------
+SALES ANALYSIS REPORT
+=====================
+
 Total Sales: 144500
+Average Sales: 12041.67
 Best Category: Electronics
-Highest Sales: 74000
+Highest Category Sales: 74000
+
+OBSERVATIONS
+------------
+Sales show a consistent upward trend over time. Electronics generated the highest revenue among all categories. The category comparison highlights differences in performance, while the pie chart illustrates each category's contribution to overall sales.
+
+CHART CHOICE & FORMATTING
+-------------------------
+Line Chart: Used for time-series analysis because it clearly shows sales trends across months and quarters.
+Bar Chart: Used to compare sales between categories and identify the best-performing category.
+Pie Chart: Used to show the percentage share of each category in total sales.
+Formatting: Titles, axis labels, legends, grid lines, percentage labels and suitable figure sizes were added to improve readability.
